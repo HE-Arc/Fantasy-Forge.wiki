@@ -13,7 +13,7 @@
 ## Conception
 
 * [Maquette interactive](https://www.figma.com/proto/jKoylCN064hjVoL1DXM6a9/Fantasy-Forge?node-id=6-1269&starting-point-node-id=6%3A1269)
-* [BD]()
+* [BD](maquette-bd)
 
 ## Délivrables
 
