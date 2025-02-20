@@ -1,0 +1,2 @@
+![image](https://github.com/user-attachments/assets/0169829d-397e-425d-913f-83fef0e1b4e9)
+le bleu indique ce qui est obligatoire pour la version de base, et le rose ce qui est optionnel si nous avons le temps.
