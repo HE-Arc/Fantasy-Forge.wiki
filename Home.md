@@ -17,4 +17,5 @@
 
 ## Délivrables
 
-* [Présentation]()
+* [Présentation](https://github.com/user-attachments/files/19790947/DevWeb_FantasyForge.pptx)
+
